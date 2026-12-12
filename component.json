@@ -1,0 +1,93 @@
+Preview
+
+Dashboard
+
+Back to files
+
+components.json
+
+Code editing is only available on paid plans.
+
+View plans
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+{
+
+"$schema": "https://ui.shadcn.com/schema.j:
+
+"style": "new-york",
+
+"rsc": false,
+
+"tsx": false,
+
+"tailwind":
+
+{
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+"config": "tailwind.config.js",
+
+"css": "src/index.css",
+
+"baseColor": "neutral",
+
+"cssVariables": true,
+
+"prefix": ""
+
+},
+
+"aliases": {
+
+"components": "@/components",
+
+"utils": "@/lib/utils",
+
+"ui": "@/components/ui",
+
+"lib": "@/lib",
+
+"hooks": "@/hooks"
+
+"iconLibrary": "lucide"
+
+20
+
+21
